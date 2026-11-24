@@ -1,7 +1,11 @@
 # GDIM 31 Final: 2D
 ## Devlogs
 ### Milestone 1
-TODO.
+· I chose 2D platform game
+· I created the bubble diagram by dividing it in five parts, UI, GameController, Cat, Tile map and items.
+· I mainly created cat parts and connection for tile map and other actions like players need to hit items.
+· [Bubble Diagram](https://docs.google.com/drawings/d/1Uz9IH4kHUC908dmnnynaFP_cJwf06g-x0o47f8q6RdM/edit)
+
 
 ### Milestone 2
 TODO.
