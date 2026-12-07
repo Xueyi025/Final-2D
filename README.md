@@ -30,11 +30,10 @@ For Madden Jerome Vennes: The countdown timer stops at -0.0012 instead of 0.
 
 ### Milestone 2
 #### Report 1
-TODO.
+For Samuel Jia：Everything I tried worked during my playtest. There were so many items to kick, and I wish I’d had a little more time to kick them all.
 
 #### Report 2
-TODO.
-
+For Ani.M: I had fun playing this 3D game, and everything I tried worked well. One thing I’d change is to have the camera zoom out a little as the bubbles get bigger so it’s easier to see what’s around them.
 ## Open-Source Assets
 - [Interior sprites](https://rcpstd.itch.io/interior-tileset-asset-pack-16x16)
 - [Ninja cat sprites](https://opengameart.org/content/cat-fighter-sprite-sheet)
