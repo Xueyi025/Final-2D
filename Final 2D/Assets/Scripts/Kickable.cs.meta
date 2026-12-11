@@ -3,7 +3,9 @@ guid: b7547f595b9814282b1f48cc15af571e
 MonoImporter:
   externalObjects: {}
   serializedVersion: 2
-  defaultReferences: []
+  defaultReferences:
+  - _rigidbody: {instanceID: 0}
+  - _explosionVfxPrefab: {instanceID: 0}
   executionOrder: 0
   icon: {instanceID: 0}
   userData: 
